@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Test</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            /* Prevent scrolling */
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+
+        .mouse-section {
+            width: 80vmin;
+            height: 80vmin;
+            position: relative;
+        }
+
+        svg {
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+        }
+
+        /* Default state is white-ish from inline styles */
+
+        /* Visited state (has been pressed) - Pastel Blue */
+        .visited:not(.active) {
+            fill: #B3D9FF !important;
+            /* Pastel Blue for tested */
+        }
+
+        /* Active state (currently pressed) - Medium Blue for better visibility */
+        .active {
+            fill: #5FA3E8 !important;
+            /* Medium Blue for pressing */
+        }
+
+        /* Disable selection */
+        * {
+            user-select: none !important;
+            -webkit-user-select: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="mouse-section">
+        <svg id="mouse" viewBox="0.917 0.331 2000 2000" xmlns="http://www.w3.org/2000/svg"
+            xmlns:bx="https://boxy-svg.com">
+            <!-- Body -->
+            <polygon style="fill: rgb(255, 255, 255);"
+                points="762.901 533.207 837.19 479.736 979.666 414.532 1106.875 384.189 1209.716 377.437 1336.374 393.357 1409.585 417.127 1476.487 452.71 1541.071 500.431 1593.42 556.291 1627.7 603.9 1668.307 684.194 1690.246 795.184 1685.87 883.063 1669.446 951.085 1639.021 1018.645 1594.49 1077.762 1391.745 1167.637 1293.837 1222.122 1236.579 1262.911 1104.818 1380.372 985.532 1496.323 844.926 1513.217 551.153 1425.339 374.566 1163.246 365.254 1124.956 361.399 958.497 446.68 838.481 549.264 720.013 664.397 607.513">
+            </polygon>
+
+            <!-- Left Click -->
+            <polygon id="mouse-1" style="fill: rgb(255, 255, 255);"
+                points="610.236 1317 792.977 1058.66 1005.542 773.958 1078.992 695.296 1190.432 660.797 1294.852 814.227 1348.032 924.339 982.406 1370.02 817.005 1420.91 605.79 1360.91">
+            </polygon>
+
+            <!-- Right Click -->
+            <polygon id="mouse-2" style="fill: rgb(255, 255, 255);"
+                points="459.432 1258.302 458.32 1234.725 621.698 1030.215 837.618 782.876 949.843 672.314 998.034 635.495 1015.703 557.266 789.408 529.271 740.344 546.192 622.891 645.612 508.993 762.294 413.651 882.575 361.77 959.442 365.604 1133.119">
+            </polygon>
+
+            <!-- Middle Click -->
+            <polygon id="mouse-3" style="fill: rgb(255, 255, 255);"
+                points="630.999 1090.223 646.047 1021.603 693.549 943.689 751.401 889.029 789.846 869.447 831.479 851.575 892.346 888.88 887.499 911.834 715.323 1122.092 694.379 1130.985 677.718 1123.949 662.842 1106.245">
+            </polygon>
+
+            <!-- Side Button 1 -->
+            <polygon id="mouse-4" style="fill: rgb(255, 255, 255);"
+                points="1260.276 1036.151 1395.09 858.858 1393.892 882.938 1377.961 925.571 1285.369 1053.932">
+            </polygon>
+
+            <!-- Side Button 2 -->
+            <polygon id="mouse-5" style="fill: rgb(255, 255, 255);"
+                points="1243.645 1054.638 1262.324 1062.141 1274.192 1074.556 1158.893 1231.773 1093.133 1241.791">
+            </polygon>
+
+            <!-- Graphics/Decorations -->
+            <g id="Layer_2" transform="matrix(3.356383, 0, 0, 3.356383, 1.583374, -0.157645)">
+                <path class="st0"
+                    d="M107.7,335l-1-49.5c0,0,132-217,301.5-165c0,0,67,19,88,88s-22.5,112-22.5,112s-54.1,22.6-73.8,34 c-10.8,6.3-25,14-46.3,33c-22.4,20-61.5,58-61.5,58l-42,5L162.7,424l-52-78.5L107.7,335z"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 3px;">
+                </path>
+                <path class="st0"
+                    d="M473.6,165.7c0,0-3.3-0.7-9.3,9c-6,9.7-44,74.3-62.3,98.3S292.3,410,292.3,410s-21.7,3.8-45.2,11.6 c-2.1,0.7-4.3,0.8-6.5,0.2c-15-3.8-76.3-19.6-92.3-27.5L107.7,335"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 3px;">
+                </path>
+                <path class="st1"
+                    d="M272.4,414.4l10.7,23.3l13.2-2.9l61.2-56.8c0,0,23.6-20.4,50.6-32.8c24-11,71-31.3,71-31.3"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-miterlimit: 10; stroke-width: 2px;"></path>
+                <path class="st2" d="M324.5,370.1l18.9-2.9l61.8-85.5c0,0,11-16,8.9-25.9"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 2px;">
+                </path>
+                <path class="st2" d="M369.3,314c0,0,5.6,0.6,8.5,5.1"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 2px;">
+                </path>
+                <path class="st2" d="M373.4,308.9c0,0,5.3,0.3,8.3,5.3"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 2px;">
+                </path>
+                <path class="st3" d="M354.7,196.8c0,0,30.7,43.6,32.5,48.5c4.3,11.5,13.9,29,13.9,29"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-miterlimit: 10; stroke-width: 3px;"></path>
+                <path class="st3"
+                    d="M180.1,405.3v-7.7c0,0,97.1-146.3,138.6-188.7c1.5-1.5,3.3-2.6,5.3-3.2l30.7-9c0,0,27.7-46.5,64-61.8 c2.2-0.9,2.9-3.8,1.4-5.6c-3.7-4.4-12.4-10-32.1-5.9c-29.8,6.3-56.4,17.9-86.9,42.2c0,0-2.2-2-13.4-2.2c-11.2-0.2-36.7-4.5-43.5-5 c-6.8-0.5-11.6-1.8-23.1,3.1"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-miterlimit: 10; stroke-width: 3px;"></path>
+                <path class="st3" d="M135,374.9V369c0,0,97.6-129.2,157.5-176.9c2.2-1.8,3.7-4.2,4.3-6.9l4.2-19.5"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-miterlimit: 10; stroke-width: 3px;"></path>
+                <g>
+                    <path class="st4"
+                        d="M113.7,338.8c3.2,3.9,6.3,7.9,9.4,11.9l4.7,6c0.8,1,1.6,2,2.3,3l2.2,3.1l17.9,24.5l-0.5-0.4l62.5,17.9 l15.6,4.5l7.8,2.2c0.6,0.2,1.3,0.4,1.9,0.5c0.6,0.1,1.2,0.2,1.8,0.2c1.2,0,2.5-0.2,3.6-0.6c10-3.9,20-8.2,30.3-11.7l0.2-0.1 l0.2,0.1c2.7,1,5.4,2.1,8.1,3.3c2.7,1.2,5.3,2.4,7.9,3.8c-2.7-1.2-5.4-2.2-8.2-3.2c-2.7-1-5.5-1.9-8.3-2.7l0.4,0 c-5,2.2-9.9,4.5-14.9,6.4l-15.1,6c-1.4,0.5-2.9,0.7-4.4,0.7c-0.7,0-1.5-0.1-2.2-0.3c-0.8-0.2-1.3-0.4-2-0.6l-7.8-2.2l-15.6-4.5 l-62.5-17.9l-0.3-0.1l-0.2-0.3l-17.9-24.5l-2.3-3c-0.7-1-1.4-2.1-2.1-3.1l-4.2-6.3C119.3,347.2,116.5,343,113.7,338.8z"
+                        style="fill: rgb(67, 112, 143);"></path>
+                </g>
+                <path class="st2"
+                    d="M187.7,324.4c0,0,2-28.6,23-48.6c17.8-16.9,31.8-21.1,35.7-22c0.7-0.2,1.4,0,2,0.3l16.6,10.4 c0,0-46.9,11.9-56.1,71.1"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 2px;">
+                </path>
+                <path class="st2" d="M262.1,262.9c0,0-17.7,0.1-37.4,24.6S203.2,336,203.2,336"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 2px;">
+                </path>
+                <path class="st2"
+                    d="M236.2,257.3c0,0,2.5-4.5,4.5-6s6.3-3.5,11.5-0.3s12.3,7.3,13.3,12.5s-7,13-7.8,13.5s-31.5,39.5-43,54.5 c0,0-6,6.8-10.5,4.8s-6.3-7.3-11-9s-8.3-4.3-8.3-6.8s1.8-5,4.5-7"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 2px;">
+                </path>
+                <g>
+                    <path class="st4"
+                        d="M189.4,332.5c-1.3,2.1-2.8,4.2-4.1,6.3l-4.5,6l-9.1,11.9l-9.1,11.9l-4.5,6c-1.6,1.9-3.3,3.8-4.9,5.7 c1.3-2.1,2.8-4.2,4.1-6.3l4.5-6l9.1-11.9l9.1-11.9l4.5-6C186.1,336.3,187.7,334.4,189.4,332.5z"
+                        style="fill: rgb(67, 112, 143);"></path>
+                </g>
+                <line class="st5" x1="197" y1="302" x2="207.7" y2="308.7"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="201.7" y1="292.8" x2="212.3" y2="299.5"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="207.8" y1="284.2" x2="218.5" y2="290.8"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="214.3" y1="277" x2="225" y2="283.7"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="220.8" y1="270.3" x2="231.5" y2="277"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="228.3" y1="265" x2="237.5" y2="270.5"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="236" y1="261.2" x2="243.8" y2="266.2"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="242.5" y1="258.2" x2="249.7" y2="262.8"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="242.5" y1="258.2" x2="249.7" y2="262.8"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <g>
+                    <path class="st4"
+                        d="M293.2,413.3c0.7,3,1.1,6.1,1.4,9.2c0.3,3.1,0.5,6.2,0.4,9.3c-0.7-3-1.1-6.1-1.4-9.2 C293.3,419.5,293.1,416.4,293.2,413.3z"
+                        style="fill: rgb(67, 112, 143);"></path>
+                </g>
+                <line class="st5" x1="195" y1="312.5" x2="203.4" y2="317.4"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+                <line class="st5" x1="193.3" y1="320.8" x2="200.3" y2="324.8"
+                    style="fill: none; stroke: rgb(67, 112, 143); stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10;">
+                </line>
+            </g>
+
+            <!-- Wheel Down -->
+            <path id="wheel-down"
+                d="M 2535.026 4098.539 H 2697.123 L 2697.123 4044.696 L 2865.168 4116.487 L 2697.123 4188.277 L 2697.123 4134.434 H 2535.026 V 4098.539 Z"
+                style="stroke: rgb(65, 107, 146); stroke-linejoin: bevel; stroke-width: 7px; fill: rgb(255, 255, 255);"
+                transform="matrix(-0.602916, 0.797805, -0.797805, -0.602916, 5457.286133, 1585.022217)"
+                bx:shape="arrow 2535.026 4044.696 330.142 143.581 35.895 168.045 0 1@dbf8f4e0"></path>
+
+            <!-- Wheel Up -->
+            <path id="wheel-up"
+                d="M 2535.02 4098.529 H 2697.117 L 2697.117 4044.686 L 2865.162 4116.477 L 2697.117 4188.267 L 2697.117 4134.424 H 2535.02 V 4098.529 Z"
+                style="stroke: rgb(65, 107, 146); stroke-linejoin: bevel; stroke-width: 7px; fill: rgb(255, 255, 255);"
+                transform="matrix(0.652356, -0.757912, 0.757912, 0.652356, -3890.125732, 71.746422)"
+                bx:shape="arrow 2535.02 4044.686 330.142 143.581 35.895 168.045 0 1@fdee07bb"></path>
+        </svg>
+    </div>
+
+    <script>
+        (function (window, document) {
+            // Prevent default wheel action (scrolling) on the whole document
+            document.addEventListener("wheel", function (e) {
+                e.preventDefault();
+            }, { passive: false });
+
+            // Handle wheel events for visualization
+            var mouseSection = document.querySelector('.mouse-section');
+            var upId, downId;
+
+            // We can listen on window or document to catch it everywhere since we prevent default anyway
+            window.addEventListener('wheel', function (e) {
+                if (e.deltaY < 0) {
+                    let el = document.getElementById('wheel-up');
+                    el.classList.add('visited');
+                    el.classList.add('active');
+                    window.clearTimeout(upId);
+                    upId = window.setTimeout(function () {
+                        el.classList.remove('active')
+                    }, 250);
+                } else if (e.deltaY > 0) {
+                    let el = document.getElementById('wheel-down');
+                    el.classList.add('visited');
+                    el.classList.add('active');
+                    window.clearTimeout(downId);
+                    downId = window.setTimeout(function () {
+                        el.classList.remove('active')
+                    }, 250);
+                }
+            }, { passive: false });
+
+            // Mouse Down
+            document.addEventListener('mousedown', function (e) {
+                e.preventDefault(); // Prevent text selection etc.
+                var buttons = e.buttons;
+                // 1: Left, 2: Right, 4: Middle, 8: Back, 16: Forward
+                if ((buttons & 1) === 1) {
+                    document.getElementById('mouse-1').classList.add('visited');
+                    document.getElementById('mouse-1').classList.add('active');
+                }
+                if ((buttons & 2) === 2) {
+                    document.getElementById('mouse-2').classList.add('visited');
+                    document.getElementById('mouse-2').classList.add('active');
+                }
+                if ((buttons & 4) === 4) {
+                    document.getElementById('mouse-3').classList.add('visited');
+                    document.getElementById('mouse-3').classList.add('active');
+                }
+                if ((buttons & 8) === 8) {
+                    document.getElementById('mouse-4').classList.add('visited');
+                    document.getElementById('mouse-4').classList.add('active');
+                }
+                if ((buttons & 16) === 16) {
+                    document.getElementById('mouse-5').classList.add('visited');
+                    document.getElementById('mouse-5').classList.add('active');
+                }
+            });
+
+            // Mouse Up
+            document.addEventListener('mouseup', function (e) {
+                e.preventDefault();
+                [1, 2, 3, 4, 5].map(function (i) {
+                    return 'mouse-' + i;
+                }).forEach(function (id) {
+                    document.getElementById(id).classList.remove('active');
+                });
+            });
+
+            // Context Menu
+            document.addEventListener('contextmenu', function (e) {
+                e.preventDefault();
+            });
+
+        })(window, document);
+    </script>
+</body>
+
+</html>
